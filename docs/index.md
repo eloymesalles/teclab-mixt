@@ -20,7 +20,8 @@ gestiona els espais. No cal que instal·les res al teu ordinador.
 ## Tres coses que convé saber abans
 
 - **No crees tu l'espai.** Te'l crea una persona administradora del Teclab, a nom teu i per al
-  teu projecte. Tu l'engegues, hi treballes i l'atures.
+  teu projecte. Tu l'engegues, hi treballes i l'atures, i si sou més d'una persona al
+  projecte, el pots [compartir](guies/compartir-espai.md).
 - **Només dades sintètiques o anonimitzades.** L'espai és un entorn d'experimentació: cap dada
   de producció. Vegeu [Dades permeses](referencia/dades.md).
 - **Els models es criden per àlies**, no pel nom del model, i amb una clau del projecte que té
